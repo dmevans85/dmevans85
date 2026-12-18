@@ -13,6 +13,14 @@ I held senior consulting roles at Rootshell Security, Pentest Partners, InteliSe
 - **PokéSet Vault Cloud:** FastAPI, PostgreSQL, Redis, Alembic, background workers, authentication, rate limiting, health/readiness checks and CI. Staged/alpha and still in development.
 - **Web/API security assessment:** a separate Kali-to-Windows-Docker lab using Burp Suite, OWASP Juice Shop and crAPI, with explicit scope and evidence/reporting standards. Assessment execution is in progress.
 
+## See the work
+
+| Public link | What you'll find |
+| --- | --- |
+| [dmevans.dev](https://dmevans.dev) | Services, writing and contact details |
+| [Service status](https://status.dmevans.dev) | Public availability status |
+| [Availability monitor](https://github.com/dmevans-ltd/public-availability-monitor) | The public HTTPS probes, workflow runs and notification test |
+
 ## Focus areas
 
 - Web and API security assessment
