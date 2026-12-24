@@ -8,8 +8,8 @@ Previous senior consulting roles include Rootshell Security, Pentest Partners, I
 
 ## 🛠 What I'm working on
 
-- **DMEvans LTD platform:** GitHub/Ansible-controlled Ubuntu infrastructure, Docker/Compose, Caddy/TLS, immutable GHCR releases, PostgreSQL/Redis, health checks, rollback, monitoring, and encrypted Backblaze B2 backups with restore testing.
-- **Monitoring platform:** FastAPI host, container and application checks, persistent metrics, incident and recovery handling, GoDaddy/OVH integrations, email/GitHub alerting and public/private status pages. Operational in production.
+- **DMEvans LTD platform:** GitHub/Ansible-controlled Ubuntu infrastructure, Docker/Compose, Caddy/TLS, immutable GHCR releases, PostgreSQL/Redis, health checks, rollback, monitoring, and encrypted backup and recovery workflows.
+- **Monitoring platform:** FastAPI host, container and application checks, persistent metrics, incident and recovery handling, GoDaddy/OVH integrations, email/GitHub alerting and public/private status pages.
 - **PokéSet Vault Cloud:** FastAPI, PostgreSQL, Redis, Alembic, background workers, authentication, rate limiting, health/readiness checks and CI. Staged/alpha and still in development.
 - **Web/API security assessment:** a separate Kali-to-Windows-Docker lab using Burp Suite, OWASP Juice Shop and crAPI, with explicit scope and evidence/reporting standards. Assessment execution is in progress.
 
